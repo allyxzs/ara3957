@@ -1,0 +1,33 @@
+{
+ "n": 3957,
+ "name": "Pause-Before-Buying Coach",
+ "function": "hands-on coach for mindful spending with weekly challenges and progress tracking",
+ "palette": "#93c5fd",
+ "layout": "ledger",
+ "port": 39570,
+ "defaults": [
+  62,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  744.0,
+  279.0,
+  50.0,
+  465.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M12 60 H108\" stroke=\"#93c5fd\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"60\" r=\"10\" fill=\"#93c5fd\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#93c5fd\" opacity=\".7\"/><circle cx=\"92\" cy=\"60\" r=\"10\" fill=\"#93c5fd\" opacity=\".45\"/><path d=\"M28 50 V30 M60 70 V92 M92 50 V30\" stroke=\"#93c5fd\" stroke-width=\"5\"/></svg>"
+}
